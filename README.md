@@ -8,7 +8,7 @@ Coming from infrastructure, I care about how software gets deployed, monitored a
 
 ## What I'm building
 
-**[Vitreous](https://github.com/DomDuva/Vitreous)** is a mediator for .NET built on source generators. It finds handlers at compile time instead of scanning assemblies with reflection, so it works with AOT and starts about 31 times faster than MediatR in my benchmarks. It also has optional Redis caching and a trace UI for seeing what happens during dispatch.
+**[Vitreous](https://github.com/DomDuva/Vitreous)** is a mediator for .NET built on source generators. It finds handlers at compile time instead of scanning assemblies with reflection, so it works with Native AOT and, with 200+ handlers, starts about 150 times faster than MediatR in my benchmarks (.NET 11). It also has optional caching and validation, a trace UI for seeing what happens during dispatch, and `dotnet new` templates, including a Clean Architecture solution. The docs are at [domduva.github.io/Vitreous](https://domduva.github.io/Vitreous/).
 
 ```sh
 dotnet add package Vitreous
